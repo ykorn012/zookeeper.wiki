@@ -1,6 +1,6 @@
 Reference URL : 
-1. https://m.blog.naver.com/PostView.nhn?blogId=pooh4880&logNo=220548546139&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
-2. https://ihong5.wordpress.com/2014/07/07/how-to-install-and-setup-apache-zookeeper-standalone-windows/
+- https://m.blog.naver.com/PostView.nhn?blogId=pooh4880&logNo=220548546139&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
+- https://ihong5.wordpress.com/2014/07/07/how-to-install-and-setup-apache-zookeeper-standalone-windows/
 
 1. Zookeeper 파일 : http://apache.mirror.cdnetworks.com/zookeeper/
 2. Create zookeeper directory (e.g. C:\Dev\zookeeper\zookeeper-3.4.13)
