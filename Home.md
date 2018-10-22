@@ -1,4 +1,7 @@
-Reference URL : 
+전제조건 : jdk/jre 설치, path 등 완료
+https://www.jamf.com/jamf-nation/articles/348/configuring-the-java_home-and-jre_home-environment-variables-on-a-windows-server
+
+0. Reference URL : 
 - https://m.blog.naver.com/PostView.nhn?blogId=pooh4880&logNo=220548546139&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
 - https://ihong5.wordpress.com/2014/07/07/how-to-install-and-setup-apache-zookeeper-standalone-windows/
 
