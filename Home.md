@@ -5,6 +5,7 @@ https://www.jamf.com/jamf-nation/articles/348/configuring-the-java_home-and-jre_
 - https://m.blog.naver.com/PostView.nhn?blogId=pooh4880&logNo=220548546139&proxyReferer=&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F
 - https://ihong5.wordpress.com/2014/07/07/how-to-install-and-setup-apache-zookeeper-standalone-windows/
 
+0. Zookeeper HOME 환경변수 설정 ZOOKEEPER_HOME = D:\SWTools\zookeeper\zookeeper-3.4.11\data
 1. Zookeeper 파일 : http://apache.mirror.cdnetworks.com/zookeeper/
 2. Create zookeeper directory (e.g. C:\Dev\zookeeper\zookeeper-3.4.13)
 3. Extract contents of Zookeeper downloaded file to above directory
